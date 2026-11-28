@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://khaledelsayedsoliman-ux.github.io/basic-emergency-care-cape-town/sitemap.xml
